@@ -1,0 +1,88 @@
+/* CSS riêng cho trang login */
+
+/* 1. CONTAINER CHÍNH - Tăng kích thước */
+.login-container {
+    /* Tăng chiều rộng tối đa */
+    max-width: 450px; 
+    margin: 100px auto; /* Tăng margin trên để cân đối hơn */
+    padding: 40px; /* Tăng padding */
+    background: white;
+    border-radius: 10px; /* Bo góc nhẹ */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2); /* Đổ bóng nổi bật hơn */
+    text-align: center;
+}
+
+/* 2. TIÊU ĐỀ - Sử dụng màu Vàng của Header */
+.login-container h2 {
+    color: #ffe600; /* Màu Vàng nổi bật */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    font-size: 28px; /* Tăng kích thước font */
+    font-weight: bold;
+}
+
+/* 3. INPUT FIELDS */
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    width: calc(100% - 22px);
+    padding: 12px; /* Tăng padding */
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* 4. NÚT ĐĂNG NHẬP - Sử dụng màu Xanh Dương của Nav */
+.login-form button {
+    background-color: #00aeff; /* Màu Xanh Dương của Nav */
+    color: white;
+    border: none;
+    padding: 12px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px; /* Tăng kích thước font nút */
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.login-form button:hover {
+    background-color: #0088cc; /* Màu hover đậm hơn */
+}
+
+/* 5. CHECKBOX VÀ ALERT */
+.admin-check {
+    text-align: left;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+.admin-check label {
+    font-size: 15px;
+    cursor: pointer;
+}
+.alert {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    text-align: left;
+    font-weight: bold;
+    font-size: 15px;
+}
+.alert.error {
+    background-color: #fdd;
+    color: #c00;
+    border: 1px solid #c00;
+}
+
+/* 6. LINK ĐĂNG KÝ */
+.register-link {
+    margin-top: 25px;
+    font-size: 15px;
+}
+.register-link a {
+    color: #00aeff; /* Màu Xanh Dương */
+    font-weight: bold;
+    text-decoration: none;
+}
+.register-link a:hover {
+    text-decoration: underline;
+}

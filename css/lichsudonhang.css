@@ -1,0 +1,86 @@
+.history-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 30px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.order-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.order-table th,
+.order-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.order-table th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+}
+
+.order-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.status-badge {
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 3px;
+    color: white;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    display: inline-block;
+}
+
+.status-Pending {
+    background-color: #2196F3;
+}
+
+.status-Processing {
+    background-color: #ff9800;
+}
+
+.status-Delivering {
+    background-color: #03A9F4;
+}
+
+.status-Completed {
+    background-color: #4CAF50;
+}
+
+.status-Cancelled {
+    background-color: #f44336;
+}
+
+.btn-detail {
+    background-color: #5cb85c;
+    color: white;
+    padding: 5px 10px;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.alert.error {
+    background-color: #f2dede;
+    color: #a94442;
+}
+
+.alert.info {
+    background-color: #d9edf7;
+    color: #31708f;
+}

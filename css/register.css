@@ -1,0 +1,95 @@
+/* CSS riêng cho trang đăng ký (register.php) */
+
+/* 1. CONTAINER CHÍNH - Kích thước và hiệu ứng */
+.register-container {
+    /* Rộng rãi hơn form login */
+    max-width: 500px; 
+    margin: 60px auto; 
+    padding: 40px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2); 
+    text-align: center;
+}
+
+/* 2. TIÊU ĐỀ - Màu Vàng của Header */
+.register-container h2 {
+    color: #ffe600; 
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* 3. INPUT FIELDS */
+.register-form input[type="text"],
+.register-form input[type="password"] {
+    width: calc(100% - 22px);
+    padding: 12px; 
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* 4. NÚT ĐĂNG KÝ - Màu Xanh Dương của Nav */
+.register-form button {
+    background-color: #00aeff; 
+    color: white;
+    border: none;
+    padding: 12px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+.register-form button:hover {
+    background-color: #0088cc;
+}
+
+/* 5. ALERT (Thông báo) */
+.alert {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    text-align: left;
+    font-weight: bold;
+    font-size: 15px;
+}
+.alert.error {
+    background-color: #fdd;
+    color: #c00;
+    border: 1px solid #c00;
+}
+.alert.success {
+    background-color: #dfd;
+    color: #0c0;
+    border: 1px solid #0c0;
+}
+
+/* 6. LINK ĐĂNG NHẬP */
+.login-link {
+    margin-top: 25px;
+    font-size: 15px;
+}
+.login-link a {
+    color: #00aeff; 
+    font-weight: bold;
+    text-decoration: none;
+}
+.login-link a:hover {
+    text-decoration: underline;
+}
+/* Thêm vào register.css */
+.admin-check {
+    text-align: left;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+.admin-check label {
+    font-size: 15px;
+    cursor: pointer;
+}
